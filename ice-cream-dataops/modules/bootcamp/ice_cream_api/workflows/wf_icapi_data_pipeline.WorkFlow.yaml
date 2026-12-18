@@ -1,0 +1,5 @@
+externalId: wf_icapi_data_pipeline
+description: >
+  Workflow to orchestrate the Ice Cream API data pipeline,
+  including asset hierarchy creation, time series contextualization,
+  datapoint extraction, and OEE time series processing.

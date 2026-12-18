@@ -227,3 +227,4 @@ def process_site(client, lookback_minutes, site):
 
                 client.data_modeling.instances.apply(ts_to_create)
                 client.time_series.data.insert_multiple(to_insert)
+ 
